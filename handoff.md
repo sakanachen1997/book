@@ -23,4 +23,4 @@
 - [x] W11 Autonomy → week-11-autonomy.md
 - [x] W12 Faith + 结业契约 + Epilogue → week-12-faith.md
 - [x] Q&A / Creative Clusters / Sacred Circle / Artist's Prayer / 十周年序 / 书单 → appendix-groups-qa.md
-- [ ] 下一步：写 SKILL.md（教学流程、诊断表、工具速查），以及 tools-quick-reference.md / coaching-playbook.md；然后提交推送。
+- [x] SKILL.md + exercise-index.md + diagnosis-map.md + README.md 完成
