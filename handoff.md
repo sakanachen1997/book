@@ -14,3 +14,6 @@
 - [x] W3 Power → week-03-power.md
 - [x] W4 Integrity → week-04-integrity.md
 - 观察：练习册各周基本就是书中 Tasks + Check-in 的可填写版（有少量措辞增补，如"记录下来"），无新增长文；练习册价值主要在 Introduction/Basic Tools 和末尾 Creative Clusters Guide。
+- [x] W5 Possibility → week-05-possibility.md
+- [x] W6 Abundance → week-06-abundance.md
+- [x] W7 Connection → week-07-connection.md
