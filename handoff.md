@@ -17,3 +17,5 @@
 - [x] W5 Possibility → week-05-possibility.md
 - [x] W6 Abundance → week-06-abundance.md
 - [x] W7 Connection → week-07-connection.md
+- [x] W8 Strength → week-08-strength.md
+- [x] W9 Compassion → week-09-compassion.md
