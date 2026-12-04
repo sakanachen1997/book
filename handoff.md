@@ -19,8 +19,8 @@
 - [x] 4.16–4.18 → 04d-numbers-slang-sentence-endings.md
 - [x] 5.1–5.6 → 05a-causative-passive-keigo-shimau-certainty-amount.md
 - [x] 5.7–5.13 → 05b-similarity-comparison-negatives-time.md
-- [ ] 6.1–6.10 → 06
-- [ ] Ch7 目次索引 → 可做 grammar-index.md
+- [x] 6.1–6.10 → 06-advanced-topics.md
+- [x] Ch7 目次（译者加的按假名索引）已读 → 改做 grammar-index.md（句型→笔记文件）
 - [ ] SKILL.md、conjugation-cheatsheet.md、exercise-bank.md、common-errors.md、README 更新
 
 ---
