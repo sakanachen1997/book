@@ -22,7 +22,7 @@
 - [x] X 旋转 + XI 其他旋转 → 10-turns.md
 - [x] 两份示范课（拍号图片已逐一辨认补全）→ 11-sample-lessons.md
 - 补遗（Supplement）注 1–21 与脚注已分散并入相应章节笔记；索引已核对覆盖。
-- [ ] SKILL.md、术语表、诊断/纠错表、教学进阶表、README
+- [x] SKILL.md、glossary-index.md（术语+跳跃分类+三派对照）、corrections-map.md（纠错+安全边界）、progression-and-class-design.md（进阶阶梯+编课）、README 完成
 
 ---
 
