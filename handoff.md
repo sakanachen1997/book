@@ -21,7 +21,7 @@
 - [x] 5.7–5.13 → 05b-similarity-comparison-negatives-time.md
 - [x] 6.1–6.10 → 06-advanced-topics.md
 - [x] Ch7 目次（译者加的按假名索引）已读 → 改做 grammar-index.md（句型→笔记文件）
-- [ ] SKILL.md、conjugation-cheatsheet.md、exercise-bank.md、common-errors.md、README 更新
+- [x] SKILL.md、conjugation-cheatsheet.md、grammar-index.md、exercise-bank.md、common-errors.md、README 更新（全部完成）
 
 ---
 
