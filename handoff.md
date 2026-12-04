@@ -15,7 +15,7 @@
 - [x] 3.8–3.12 → 03b-basic-grammar-verb-particles-clauses-no.md
 - [x] 4.1–4.5 → 04a-politeness-questions-compound-te.md
 - [x] 4.6–4.10 → 04b-potential-naru-conditionals-must-desire.md
-- [ ] 4.11–4.15 → 04c
+- [x] 4.11–4.15 → 04c-quoting-iu-try-giving-requests.md
 - [ ] 4.16–4.18 → 04d
 - [ ] 5.1–5.6 → 05a；5.7–5.13 → 05b
 - [ ] 6.1–6.10 → 06
