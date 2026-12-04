@@ -16,7 +16,7 @@
 - [x] 4.1–4.5 → 04a-politeness-questions-compound-te.md
 - [x] 4.6–4.10 → 04b-potential-naru-conditionals-must-desire.md
 - [x] 4.11–4.15 → 04c-quoting-iu-try-giving-requests.md
-- [ ] 4.16–4.18 → 04d
+- [x] 4.16–4.18 → 04d-numbers-slang-sentence-endings.md
 - [ ] 5.1–5.6 → 05a；5.7–5.13 → 05b
 - [ ] 6.1–6.10 → 06
 - [ ] Ch7 目次索引 → 可做 grammar-index.md
