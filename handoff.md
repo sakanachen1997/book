@@ -1,26 +1,27 @@
 # Handoff / 进度记录
 
-任务：精读《The Artist's Way》(25周年版) 与《The Artist's Way Workbook》，为每章写学习笔记，最终做成一个可以教授/指导本书内容的 skill。不使用 subagent。
+## 当前任务（2026-12）：Tae Kim《日语语法指南》（中译本，pizzamx 译，303 页 PDF）→ skill `japanese-grammar-tutor`
+- 要求：充分阅读每一章，掌握练习与基本思想，做成可教授并灵活运用的 skill；不使用 subagent；每章写 md。
+- 原文：`pdftotext -layout` 后清洗（去行首空白、空行、页码）得到 `$SCRATCH/txt/c.txt`（9979 行）。
+  SCRATCH=/tmp/claude-0/s/956011688927/scratchpad（可能被清理；重建命令：
+  `pdftotext -layout taekim_a4.pdf tk.txt; sed -E 's/^\s+//; s/\s+$//; s/ {2,}/  /g' tk.txt | grep -v -E '^\s*$|^[0-9]+$|^[ivx]+$' > c.txt`）
+- c.txt 分段行号：Ch1 300；Ch2 359；3.1 670；3.8 1337；3.12 1997；4.1 2135；4.2 2373；4.3 2495；4.4 2691；4.5 3011；4.6 3273；4.7 3423；4.8 3539；4.9 3754；4.10 3920；4.11 4121；4.12 4247；4.13 4471；4.14 4569；4.15 4772；4.16 4975；4.17 5211；4.18 5490；5.1 5764；5.2 6067；5.3 6355；5.4 6453；5.5 6546；5.6 6682；5.7 7079；5.8 7351；5.9 7552；5.10 7638；5.11 7789；5.12 7915；5.13 8128；6.1 8212；6.2 8347；6.3 8564；6.4 8712；6.5 8905；6.6 9035；6.7 9194；6.8 9411；6.9 9524；6.10 9634；Ch7 目次(索引) ~9700–9979。
+- 本书无独立习题（原网站练习另行发布），4.18 为复习对话；笔记中的"练习"为据各章例句设计。
+- 笔记位置：`.claude/skills/japanese-grammar-tutor/references/`
 
-- 原文文本（会话临时目录，可能被清理）：`$SCRATCH/txt/book.txt`（6328 行）、`$SCRATCH/txt/wb.txt`（2698 行），由 `pandoc xxx.epub -t plain --wrap=none` 生成。
-- 正书分段行号：引言/基础工具 200–858；W1 859；W2 1153；W3 1444；W4 1781；W5 2056；W6 2326；W7 2542；W8 2796；W9 3182；W10 3402；W11 3711；W12 3911；结语/Q&A/Creative Clusters 4150–4257；附录1/2 4258–4476；阅读书单 4477。
-- 练习册分段行号：引言 166；Basic Tools 226；W1 746；W2 925；W3 1069；W4 1227；W5 1360；W6 1531；W7 1674；W8 1829；W9 1983；W10 2141；W11 2336；W12 2476；Creative Clusters 2626。
-- 笔记位置：`.claude/skills/artists-way-coach/references/`
+### 进度
+- [x] Ch1–2 → 01-intro-and-writing-system.md
+- [x] 3.1–3.7 → 03a-basic-grammar-state-particles-adj-verbs.md
+- [x] 3.8–3.12 → 03b-basic-grammar-verb-particles-clauses-no.md
+- [ ] 4.1–4.5 → 04a
+- [ ] 4.6–4.10 → 04b
+- [ ] 4.11–4.15 → 04c
+- [ ] 4.16–4.18 → 04d
+- [ ] 5.1–5.6 → 05a；5.7–5.13 → 05b
+- [ ] 6.1–6.10 → 06
+- [ ] Ch7 目次索引 → 可做 grammar-index.md
+- [ ] SKILL.md、conjugation-cheatsheet.md、exercise-bank.md、common-errors.md、README 更新
 
-## 进度
-- [x] 00 引言 + 基础工具（书 + 练习册 Basic Tools）→ references/00-intro-and-basic-tools.md
-- [x] W1 Safety → week-01-safety.md
-- [x] W2 Identity → week-02-identity.md
-- [x] W3 Power → week-03-power.md
-- [x] W4 Integrity → week-04-integrity.md
-- 观察：练习册各周基本就是书中 Tasks + Check-in 的可填写版（有少量措辞增补，如"记录下来"），无新增长文；练习册价值主要在 Introduction/Basic Tools 和末尾 Creative Clusters Guide。
-- [x] W5 Possibility → week-05-possibility.md
-- [x] W6 Abundance → week-06-abundance.md
-- [x] W7 Connection → week-07-connection.md
-- [x] W8 Strength → week-08-strength.md
-- [x] W9 Compassion → week-09-compassion.md
-- [x] W10 Self-Protection → week-10-self-protection.md
-- [x] W11 Autonomy → week-11-autonomy.md
-- [x] W12 Faith + 结业契约 + Epilogue → week-12-faith.md
-- [x] Q&A / Creative Clusters / Sacred Circle / Artist's Prayer / 十周年序 / 书单 → appendix-groups-qa.md
-- [x] SKILL.md + exercise-index.md + diagnosis-map.md + README.md 完成
+---
+
+## 已完成的上一个任务：Artist's Way（艺术家之路）→ skill `artists-way-coach`（全部完成，见 .claude/skills/artists-way-coach/）
