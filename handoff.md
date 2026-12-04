@@ -13,8 +13,8 @@
 - [x] Ch1–2 → 01-intro-and-writing-system.md
 - [x] 3.1–3.7 → 03a-basic-grammar-state-particles-adj-verbs.md
 - [x] 3.8–3.12 → 03b-basic-grammar-verb-particles-clauses-no.md
-- [ ] 4.1–4.5 → 04a
-- [ ] 4.6–4.10 → 04b
+- [x] 4.1–4.5 → 04a-politeness-questions-compound-te.md
+- [x] 4.6–4.10 → 04b-potential-naru-conditionals-must-desire.md
 - [ ] 4.11–4.15 → 04c
 - [ ] 4.16–4.18 → 04d
 - [ ] 5.1–5.6 → 05a；5.7–5.13 → 05b
